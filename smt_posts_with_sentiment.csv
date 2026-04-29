@@ -1,0 +1,401 @@
+post_id,username,platform,category,product,brand,post_text,timestamp,likes,retweets,comments,compound_score,predicted_sentiment,actual_sentiment
+94,user_0090,Twitter,Electronics,Gaming Mouse,PixelGear,The packaging of Gaming Mouse was decent. Product itself is standard.,2024-10-01 15:54:00,18,1,2,0.0,neutral,neutral
+272,user_0106,LinkedIn,Appliances,Mechanical Keyboard,TypeFast,My Mechanical Keyboard works fine but the instructions were a bit confusing. 😤 #Frustrated,2024-10-01 19:54:00,94,9,1,-0.5005,negative,neutral
+300,user_0050,Twitter,Appliances,"Smart TV 55""",ViewTech,"Shipping took 3 weeks and Smart TV 55"" arrived broken. Unacceptable! 😤 #Frustrated",2024-10-01 20:05:00,75,15,3,-0.9468,negative,negative
+328,daily_shopper_651,Instagram,Software,Mechanical Keyboard,TypeFast,Ordered Mechanical Keyboard last week. Tracking shows it's out for delivery.,2024-10-01 21:17:00,26,6,1,0.0,neutral,neutral
+206,consumer_voice_474,LinkedIn,Software,Laptop Z5,CompuMax,Comparing Laptop Z5 with similar items before making a decision. 😊 #Happy,2024-10-02 13:32:00,58,5,0,0.4621,positive,neutral
+267,user_0077,Instagram,Electronics,Portable Charger,PowerBox,Deeply disappointed with Portable Charger. Stopped working within a week.,2024-10-02 14:02:00,120,11,12,-0.671,negative,negative
+253,buyer_beware_143,Instagram,Software,"Smart TV 55""",ViewTech,"My life changed after getting Smart TV 55"". No exaggeration!",2024-10-02 17:52:00,61,13,6,0.0,neutral,positive
+270,consumer_voice_277,Instagram,Software,Security Camera,SafeHome,Ordered Security Camera last week. Tracking shows it's out for delivery. 🔥 #MustHave,2024-10-02 18:12:00,37,4,5,0.0,neutral,neutral
+259,daily_shopper_104,Reddit,Accessories,Mechanical Keyboard,TypeFast,TypeFast ignored my complaint about a defective Mechanical Keyboard. Shocking!,2024-10-02 18:59:00,81,4,6,-0.9178,negative,negative
+69,user_0061,Instagram,Software,Security Camera,SafeHome,Just got my Security Camera and I'm blown away. SafeHome really delivered.,2024-10-02 20:05:00,115,3,14,0.3452,positive,positive
+47,user_0186,Reddit,Appliances,Mechanical Keyboard,TypeFast,Great value for money! Mechanical Keyboard from TypeFast is simply the best.,2024-10-02 20:52:00,250,6,27,0.8259,positive,positive
+239,tech_fan_105,Reddit,Software,Robot Vacuum,CleanBot,Deeply disappointed with Robot Vacuum. Stopped working within a week.,2024-10-02 22:08:00,49,6,7,-0.671,negative,negative
+240,daily_shopper_907,Facebook,Appliances,Portable Charger,PowerBox,The Portable Charger has some good points and some not-so-good ones. 👎 #Disappointed,2024-10-04 14:18:00,4,1,0,-0.2449,negative,neutral
+360,user_0103,Facebook,Appliances,Air Purifier,FreshAir,The packaging of Air Purifier was decent. Product itself is standard. #Review #FreshAir,2024-10-04 19:09:00,6,2,0,0.0,neutral,neutral
+322,honest_review_644,Reddit,Accessories,Coffee Maker Elite,BrewCo,BrewCo announced an update to Coffee Maker Elite. Changes seem moderate.,2024-10-05 13:21:00,92,7,10,0.0,neutral,neutral
+282,daily_shopper_72,Reddit,Electronics,Smart Watch V3,TimeTech,Anyone else tried the latest Smart Watch V3? Looking for honest opinions. 😊 #Happy,2024-10-05 14:41:00,37,7,3,0.4621,positive,neutral
+32,tech_fan_914,LinkedIn,Appliances,Mechanical Keyboard,TypeFast,Amazing customer support from TypeFast when setting up Mechanical Keyboard. #Review #TypeFast,2024-10-06 14:30:00,312,9,29,0.6351,positive,positive
+21,user_0053,Facebook,Services,Laptop Z5,CompuMax,Absolutely love Laptop Z5! Best purchase I've made all year. Highly recommend!,2024-10-06 18:13:00,349,31,42,0.9811,positive,positive
+278,tech_fan_143,Reddit,Services,Portable Charger,PowerBox,The new Portable Charger is a game-changer. So happy with this purchase!,2024-10-07 16:16:00,419,22,1,0.8617,positive,positive
+355,happy_customer_699,Instagram,Services,Laptop Z5,CompuMax,Just unboxed my Laptop Z5. Will share my full review after using it.,2024-10-07 20:53:00,74,15,8,0.0,neutral,neutral
+194,user_0164,LinkedIn,Services,Portable Charger,PowerBox,Can't stop recommending Portable Charger to everyone I know. Totally worth it! 😊 #Happy,2024-10-08 11:32:00,148,7,18,0.7563,positive,positive
+286,user_0089,Instagram,Appliances,Coffee Maker Elite,BrewCo,Coffee Maker Elite overheated in minutes. Dangerous product from BrewCo!,2024-10-08 14:36:00,99,11,13,-0.8798,negative,negative
+78,user_0126,LinkedIn,Software,Laptop Z5,CompuMax,Hidden charges and terrible Laptop Z5 quality. CompuMax is a scam! 😤 #Frustrated,2024-10-08 16:22:00,95,13,2,-0.9385,negative,negative
+244,buyer_beware_270,Facebook,Accessories,Laptop Z5,CompuMax,Laptop Z5 overheated in minutes. Dangerous product from CompuMax! 😊 #Happy,2024-10-08 18:34:00,71,5,5,-0.7039,negative,negative
+187,daily_shopper_876,Twitter,Services,Wireless Earbuds,AudioMax,Great value for money! Wireless Earbuds from AudioMax is simply the best.,2024-10-08 21:08:00,262,26,29,0.8259,positive,positive
+71,honest_review_271,Facebook,Electronics,Air Purifier,FreshAir,Awful! FreshAir charged me twice and Air Purifier never arrived.,2024-10-09 15:49:00,106,10,14,-0.8093,negative,negative
+189,happy_customer_882,Instagram,Software,Portable Charger,PowerBox,Absolutely love Portable Charger! Best purchase I've made all year. Highly recommend!,2024-10-09 22:02:00,146,13,5,0.9811,positive,positive
+260,user_0111,Twitter,Electronics,Blender Pro,KitchenAce,Blender Pro overheated in minutes. Dangerous product from KitchenAce!,2024-10-10 07:37:00,17,0,2,-0.8798,negative,negative
+16,user_0036,Instagram,Accessories,SmartPhone X12,TechNova,Buyer beware! SmartPhone X12 looks nothing like the photos. False advertising!,2024-10-10 13:32:00,67,2,5,-0.8093,negative,negative
+213,user_0200,LinkedIn,Accessories,Security Camera,SafeHome,So-so experience with SafeHome. Security Camera is okay for the price.,2024-10-10 16:10:00,72,7,9,0.0,neutral,neutral
+113,user_0100,Facebook,Accessories,Robot Vacuum,CleanBot,The new Robot Vacuum is a game-changer. So happy with this purchase! 😊 #Happy,2024-10-10 23:40:00,58,8,8,0.9468,positive,positive
+57,consumer_voice_651,LinkedIn,Services,Laptop Z5,CompuMax,"Fast delivery, perfect packaging, and an amazing Laptop Z5. Thank you CompuMax!",2024-10-11 14:07:00,285,48,26,0.9354,positive,positive
+209,buyer_beware_253,Instagram,Accessories,Coffee Maker Elite,BrewCo,Anyone else tried the latest Coffee Maker Elite? Looking for honest opinions.,2024-10-11 18:25:00,58,9,3,0.0,neutral,neutral
+129,tech_fan_914,Twitter,Software,Wireless Earbuds,AudioMax,AudioMax released the new Wireless Earbuds. Interesting specs on paper.,2024-10-12 14:52:00,57,5,0,0.0,neutral,neutral
+147,daily_shopper_371,Facebook,Accessories,Wireless Earbuds,AudioMax,Thrilled with Wireless Earbuds! The features are exactly what I needed.,2024-10-12 17:42:00,177,4,17,0.5546,positive,positive
+263,user_0029,Facebook,Appliances,Portable Charger,PowerBox,Loved every bit of using Portable Charger. Will be a loyal customer forever. 😊 #Happy,2024-10-12 20:07:00,232,39,19,0.8798,positive,positive
+19,user_0171,Instagram,Accessories,Wireless Earbuds,AudioMax,"So smooth, so fast, so reliable – Wireless Earbuds is unbeatable.",2024-10-12 20:53:00,141,1,0,0.9633,positive,positive
+248,honest_review_644,Reddit,Appliances,Wireless Earbuds,AudioMax,Ordered Wireless Earbuds last week. Tracking shows it's out for delivery.,2024-10-12 21:40:00,85,11,1,0.0,neutral,neutral
+339,user_0136,Reddit,Electronics,AirPods Pro,SoundWave,Received AirPods Pro from SoundWave today. Setup was straightforward.,2024-10-13 15:41:00,29,3,2,0.0,neutral,neutral
+254,user_0196,Instagram,Appliances,AirPods Pro,SoundWave,AirPods Pro exceeded all my expectations. The quality is outstanding!,2024-10-14 10:20:00,188,19,4,0.7913,positive,positive
+353,tech_fan_115,Instagram,Software,Laptop Z5,CompuMax,CompuMax has a sale on Laptop Z5. Worth checking if you need one.,2024-10-14 15:39:00,25,1,0,0.3584,positive,neutral
+336,user_0059,Twitter,Software,"Smart TV 55""",ViewTech,"Complete waste of money. Smart TV 55"" is nothing like what was advertised.",2024-10-14 23:46:00,158,7,9,-0.5546,negative,negative
+128,happy_customer_258,Instagram,Accessories,SmartPhone X12,TechNova,Returns process for TechNova is a nightmare. Stuck with a broken SmartPhone X12.,2024-10-14 23:54:00,31,4,0,-0.868,negative,negative
+301,real_opinion_217,Facebook,Electronics,Laptop Z5,CompuMax,CompuMax has the worst customer service I've ever experienced. Avoid Laptop Z5!,2024-10-15 16:50:00,101,15,7,-0.8617,negative,negative
+359,real_opinion_218,LinkedIn,Accessories,Blender Pro,KitchenAce,Regret buying Blender Pro. The quality is shockingly poor for the price.,2024-10-15 18:35:00,122,18,13,-0.62,negative,negative
+133,daily_shopper_465,Instagram,Appliances,Fitness Tracker,FitPlus,Buyer beware! Fitness Tracker looks nothing like the photos. False advertising!,2024-10-15 22:38:00,137,0,16,-0.8093,negative,negative
+265,user_0135,LinkedIn,Electronics,Portable Charger,PowerBox,Anyone else tried the latest Portable Charger? Looking for honest opinions.,2024-10-16 07:21:00,54,4,1,0.0,neutral,neutral
+109,user_0067,Reddit,Services,Smart Watch V3,TimeTech,The packaging of Smart Watch V3 was decent. Product itself is standard. 😤 #Frustrated,2024-10-16 07:31:00,95,13,2,-0.5005,negative,neutral
+250,user_0104,Instagram,Accessories,AirPods Pro,SoundWave,Returns process for SoundWave is a nightmare. Stuck with a broken AirPods Pro.,2024-10-16 12:28:00,116,0,13,-0.868,negative,negative
+243,user_0180,LinkedIn,Software,Gaming Mouse,PixelGear,Received Gaming Mouse from PixelGear today. Setup was straightforward.,2024-10-16 14:13:00,94,18,11,0.0,neutral,neutral
+325,daily_shopper_374,LinkedIn,Electronics,Gaming Mouse,PixelGear,Incredible experience with PixelGear. Will definitely buy again.,2024-10-16 22:03:00,443,81,37,0.6044,positive,positive
+200,user_0123,LinkedIn,Accessories,Coffee Maker Elite,BrewCo,Just unboxed my Coffee Maker Elite. Will share my full review after using it. 😊 #Happy,2024-10-16 22:58:00,31,3,3,0.4621,positive,neutral
+84,user_0090,Instagram,Appliances,Security Camera,SafeHome,"Fast delivery, perfect packaging, and an amazing Security Camera. Thank you SafeHome!",2024-10-17 09:58:00,151,20,13,0.9354,positive,positive
+68,user_0063,Twitter,Services,Mechanical Keyboard,TypeFast,Absolutely love Mechanical Keyboard! Best purchase I've made all year. Highly recommend! 👎 #Disappointed,2024-10-17 16:28:00,450,89,31,0.9354,positive,positive
+344,gadget_guru_575,Twitter,Electronics,Security Camera,SafeHome,Absolutely love Security Camera! Best purchase I've made all year. Highly recommend!,2024-10-17 22:58:00,249,7,26,0.9811,positive,positive
+279,user_0102,Reddit,Accessories,Portable Charger,PowerBox,PowerBox has the worst customer service I've ever experienced. Avoid Portable Charger!,2024-10-18 10:00:00,15,1,0,-0.8617,negative,negative
+256,tech_fan_96,Facebook,Appliances,"Smart TV 55""",ViewTech,"Returns process for ViewTech is a nightmare. Stuck with a broken Smart TV 55"". #Review #ViewTech",2024-10-18 10:37:00,186,24,11,-0.868,negative,negative
+37,user_0110,Twitter,Software,Coffee Maker Elite,BrewCo,"So smooth, so fast, so reliable – Coffee Maker Elite is unbeatable.",2024-10-18 11:14:00,196,9,22,0.9633,positive,positive
+357,buyer_beware_552,LinkedIn,Accessories,Fitness Tracker,FitPlus,Anyone else tried the latest Fitness Tracker? Looking for honest opinions.,2024-10-18 11:26:00,77,16,4,0.0,neutral,neutral
+220,user_0033,Instagram,Software,"Smart TV 55""",ViewTech,"Regret buying Smart TV 55"". The quality is shockingly poor for the price.",2024-10-18 15:19:00,68,7,2,-0.62,negative,negative
+332,user_0085,Reddit,Electronics,"Smart TV 55""",ViewTech,"Extremely poor experience. Smart TV 55"" doesn't even function properly.",2024-10-18 17:57:00,125,11,6,-0.6351,negative,negative
+131,user_0010,Facebook,Appliances,SmartPhone X12,TechNova,Loved every bit of using SmartPhone X12. Will be a loyal customer forever.,2024-10-18 22:28:00,315,0,5,0.7039,positive,positive
+33,tech_fan_33,Instagram,Appliances,Portable Charger,PowerBox,Shipping took 3 weeks and Portable Charger arrived broken. Unacceptable!,2024-10-19 07:57:00,192,6,24,-0.8483,negative,negative
+158,consumer_voice_168,Reddit,Appliances,Gaming Mouse,PixelGear,Gaming Mouse exceeded all my expectations. The quality is outstanding! 😊 #Happy,2024-10-19 10:03:00,148,30,12,0.9178,positive,positive
+308,honest_review_634,Facebook,Software,Blender Pro,KitchenAce,Received Blender Pro from KitchenAce today. Setup was straightforward.,2024-10-19 10:59:00,13,0,1,0.0,neutral,neutral
+273,tech_fan_759,Facebook,Software,Fitness Tracker,FitPlus,Deeply disappointed with Fitness Tracker. Stopped working within a week.,2024-10-19 15:05:00,11,1,2,-0.671,negative,negative
+143,happy_customer_118,Facebook,Accessories,Blender Pro,KitchenAce,Using Blender Pro for the first time. More thoughts coming soon. #Review #KitchenAce,2024-10-19 21:02:00,16,0,1,0.0,neutral,neutral
+366,user_0027,LinkedIn,Accessories,Robot Vacuum,CleanBot,The new Robot Vacuum is a game-changer. So happy with this purchase!,2024-10-20 08:09:00,475,41,38,0.8617,positive,positive
+398,honest_review_850,LinkedIn,Electronics,Blender Pro,KitchenAce,Mixed feelings about Blender Pro. Does the job but nothing special.,2024-10-20 10:11:00,60,9,0,0.0,neutral,neutral
+186,real_opinion_406,Instagram,Services,Robot Vacuum,CleanBot,CleanBot ignored my complaint about a defective Robot Vacuum. Shocking! 👎 #Disappointed,2024-10-20 12:20:00,133,14,3,-0.9757,negative,negative
+203,honest_review_368,LinkedIn,Accessories,Air Purifier,FreshAir,Awful! FreshAir charged me twice and Air Purifier never arrived.,2024-10-20 13:21:00,58,6,3,-0.8093,negative,negative
+192,user_0058,Twitter,Software,Blender Pro,KitchenAce,Five stars for Blender Pro. Customer service was also top-notch! 😤 #Frustrated,2024-10-20 15:12:00,479,92,48,0.6351,positive,positive
+217,user_0003,Facebook,Software,Coffee Maker Elite,BrewCo,Thrilled with Coffee Maker Elite! The features are exactly what I needed.,2024-10-20 19:20:00,184,6,2,0.5546,positive,positive
+101,tech_fan_239,Twitter,Accessories,Fitness Tracker,FitPlus,Incredible experience with FitPlus. Will definitely buy again.,2024-10-20 22:04:00,46,1,0,0.6044,positive,positive
+264,user_0086,Facebook,Appliances,AirPods Pro,SoundWave,Just got my AirPods Pro and I'm blown away. SoundWave really delivered.,2024-10-21 22:22:00,267,33,16,0.3452,positive,positive
+382,buyer_beware_920,Reddit,Accessories,"Smart TV 55""",ViewTech,"The new Smart TV 55"" is a game-changer. So happy with this purchase!",2024-10-22 07:20:00,126,25,7,0.8617,positive,positive
+266,daily_shopper_285,Twitter,Appliances,Wireless Earbuds,AudioMax,The Wireless Earbuds I received was damaged and AudioMax refused to replace it. 👎 #Disappointed,2024-10-22 18:10:00,65,12,1,-0.9178,negative,negative
+125,buyer_beware_225,Instagram,Software,Laptop Z5,CompuMax,Thrilled with Laptop Z5! The features are exactly what I needed.,2024-10-22 21:02:00,210,23,21,0.5546,positive,positive
+255,happy_customer_611,Instagram,Software,AirPods Pro,SoundWave,Deeply disappointed with AirPods Pro. Stopped working within a week.,2024-10-22 21:22:00,184,13,20,-0.671,negative,negative
+40,consumer_voice_274,LinkedIn,Electronics,Gaming Mouse,PixelGear,Gaming Mouse overheated in minutes. Dangerous product from PixelGear!,2024-10-22 21:58:00,32,0,3,-0.8798,negative,negative
+208,user_0099,LinkedIn,Services,Blender Pro,KitchenAce,Using Blender Pro for the first time. More thoughts coming soon.,2024-10-23 10:58:00,12,1,0,0.0,neutral,neutral
+269,user_0036,Reddit,Accessories,Gaming Mouse,PixelGear,My life changed after getting Gaming Mouse. No exaggeration!,2024-10-23 14:51:00,264,2,25,0.0,neutral,positive
+41,gadget_guru_226,Facebook,Accessories,AirPods Pro,SoundWave,Complete waste of money. AirPods Pro is nothing like what was advertised.,2024-10-24 08:16:00,97,10,3,-0.5546,negative,negative
+379,gadget_guru_829,LinkedIn,Electronics,Laptop Z5,CompuMax,"Fast delivery, perfect packaging, and an amazing Laptop Z5. Thank you CompuMax!",2024-10-25 10:11:00,343,6,35,0.9354,positive,positive
+371,happy_customer_12,LinkedIn,Services,Security Camera,SafeHome,Shipping took 3 weeks and Security Camera arrived broken. Unacceptable! #UnboxingDay,2024-10-25 17:32:00,21,0,1,-0.8483,negative,negative
+312,honest_review_550,Facebook,Electronics,Coffee Maker Elite,BrewCo,Buyer beware! Coffee Maker Elite looks nothing like the photos. False advertising!,2024-10-25 21:13:00,104,15,12,-0.8093,negative,negative
+289,user_0031,Twitter,Appliances,Smart Watch V3,TimeTech,Can't stop recommending Smart Watch V3 to everyone I know. Totally worth it! 👎 #Disappointed,2024-10-26 11:21:00,367,22,20,-0.1366,negative,positive
+358,user_0177,Instagram,Appliances,Portable Charger,PowerBox,PowerBox ignored my complaint about a defective Portable Charger. Shocking!,2024-10-26 13:39:00,182,18,21,-0.9178,negative,negative
+271,user_0120,LinkedIn,Accessories,Gaming Mouse,PixelGear,Shipping took 3 weeks and Gaming Mouse arrived broken. Unacceptable!,2024-10-26 14:09:00,1,1,0,-0.8483,negative,negative
+337,user_0021,LinkedIn,Software,Smart Watch V3,TimeTech,Smart Watch V3 overheated in minutes. Dangerous product from TimeTech! 👎 #Disappointed,2024-10-26 18:45:00,104,9,2,-0.964,negative,negative
+235,real_opinion_787,Facebook,Services,AirPods Pro,SoundWave,Mixed feelings about AirPods Pro. Does the job but nothing special. 😤 #Frustrated,2024-10-26 21:07:00,33,7,4,0.367,positive,neutral
+223,user_0150,Reddit,Services,Laptop Z5,CompuMax,"Fast delivery, perfect packaging, and an amazing Laptop Z5. Thank you CompuMax!",2024-10-26 22:20:00,90,12,5,0.9354,positive,positive
+93,consumer_voice_364,Instagram,Appliances,Security Camera,SafeHome,Just got my Security Camera and I'm blown away. SafeHome really delivered.,2024-10-27 09:53:00,391,70,13,0.3452,positive,positive
+59,user_0123,Instagram,Services,"Smart TV 55""",ViewTech,"Received Smart TV 55"" from ViewTech today. Setup was straightforward.",2024-10-27 13:16:00,84,2,2,0.0,neutral,neutral
+38,user_0011,LinkedIn,Software,Fitness Tracker,FitPlus,Can't stop recommending Fitness Tracker to everyone I know. Totally worth it!,2024-10-27 20:24:00,463,74,44,0.4522,positive,positive
+225,real_opinion_323,Reddit,Appliances,SmartPhone X12,TechNova,The SmartPhone X12 has some good points and some not-so-good ones.,2024-10-27 21:51:00,37,1,3,0.3584,positive,neutral
+103,user_0180,LinkedIn,Accessories,Coffee Maker Elite,BrewCo,The Coffee Maker Elite I received was damaged and BrewCo refused to replace it. 👎 #Disappointed,2024-10-28 11:42:00,123,7,3,-0.9178,negative,negative
+146,user_0063,Instagram,Electronics,AirPods Pro,SoundWave,Incredible experience with SoundWave. Will definitely buy again.,2024-10-28 16:44:00,469,62,12,0.6044,positive,positive
+368,happy_customer_395,LinkedIn,Services,Blender Pro,KitchenAce,KitchenAce has the worst customer service I've ever experienced. Avoid Blender Pro!,2024-10-28 17:21:00,92,9,3,-0.8617,negative,negative
+372,buyer_beware_552,Reddit,Electronics,SmartPhone X12,TechNova,Terrible quality! My SmartPhone X12 broke in just 3 days. Very frustrated.,2024-10-28 20:53:00,26,1,4,-0.8144,negative,negative
+191,real_opinion_323,LinkedIn,Software,Laptop Z5,CompuMax,CompuMax announced an update to Laptop Z5. Changes seem moderate.,2024-10-29 07:48:00,2,1,1,0.0,neutral,neutral
+83,user_0050,Twitter,Accessories,Security Camera,SafeHome,Neutral review: Security Camera is average. Neither impressed nor disappointed.,2024-10-29 13:39:00,32,2,5,0.0873,positive,neutral
+171,user_0163,Reddit,Accessories,"Smart TV 55""",ViewTech,"Terrible quality! My Smart TV 55"" broke in just 3 days. Very frustrated. 😤 #Frustrated",2024-10-29 16:49:00,73,6,7,-0.9341,negative,negative
+152,user_0041,Facebook,Appliances,Laptop Z5,CompuMax,Just got my Laptop Z5 and I'm blown away. CompuMax really delivered.,2024-10-29 18:33:00,458,36,54,0.3452,positive,positive
+362,buyer_beware_272,Twitter,Software,"Smart TV 55""",ViewTech,"ViewTech has a sale on Smart TV 55"". Worth checking if you need one.",2024-10-29 19:15:00,65,12,4,0.3584,positive,neutral
+86,tech_fan_26,Twitter,Accessories,Wireless Earbuds,AudioMax,AudioMax released the new Wireless Earbuds. Interesting specs on paper.,2024-10-29 19:54:00,71,11,1,0.0,neutral,neutral
+24,user_0169,Facebook,Electronics,Smart Watch V3,TimeTech,The Smart Watch V3 has some good points and some not-so-good ones.,2024-10-30 14:01:00,84,6,6,0.3584,positive,neutral
+126,user_0100,Facebook,Services,"Smart TV 55""",ViewTech,"Thrilled with Smart TV 55""! The features are exactly what I needed.",2024-10-30 14:19:00,494,60,57,0.5546,positive,positive
+233,real_opinion_275,Reddit,Software,Laptop Z5,CompuMax,Honestly impressed by CompuMax's commitment to quality. Laptop Z5 is flawless.,2024-10-30 19:40:00,94,5,10,0.8957,positive,positive
+100,buyer_beware_774,Twitter,Accessories,Portable Charger,PowerBox,PowerBox announced an update to Portable Charger. Changes seem moderate.,2024-10-30 20:21:00,58,6,6,0.0,neutral,neutral
+338,daily_shopper_285,Reddit,Appliances,Air Purifier,FreshAir,"So smooth, so fast, so reliable – Air Purifier is unbeatable.",2024-10-31 07:00:00,343,11,7,0.9633,positive,positive
+310,user_0011,Facebook,Accessories,SmartPhone X12,TechNova,"So smooth, so fast, so reliable – SmartPhone X12 is unbeatable.",2024-10-31 08:47:00,243,17,23,0.9633,positive,positive
+114,consumer_voice_74,Instagram,Electronics,Portable Charger,PowerBox,Using Portable Charger for the first time. More thoughts coming soon.,2024-10-31 10:09:00,32,3,1,0.0,neutral,neutral
+22,user_0092,Facebook,Software,Air Purifier,FreshAir,Neutral review: Air Purifier is average. Neither impressed nor disappointed.,2024-10-31 12:51:00,22,3,0,0.0873,positive,neutral
+193,consumer_voice_700,Twitter,Appliances,"Smart TV 55""",ViewTech,"My Smart TV 55"" works fine but the instructions were a bit confusing.",2024-10-31 13:04:00,12,0,1,0.0,neutral,neutral
+91,real_opinion_235,Facebook,Electronics,Coffee Maker Elite,BrewCo,The new Coffee Maker Elite is a game-changer. So happy with this purchase! 🔥 #MustHave,2024-10-31 18:06:00,351,47,34,0.8617,positive,positive
+315,gadget_guru_715,LinkedIn,Services,Fitness Tracker,FitPlus,FitPlus has the worst customer service I've ever experienced. Avoid Fitness Tracker!,2024-10-31 18:31:00,152,28,5,-0.8617,negative,negative
+181,happy_customer_395,Facebook,Accessories,Laptop Z5,CompuMax,The Laptop Z5 has some good points and some not-so-good ones.,2024-11-01 07:16:00,49,3,7,0.3584,positive,neutral
+168,user_0010,Reddit,Accessories,Security Camera,SafeHome,SafeHome released the new Security Camera. Interesting specs on paper.,2024-11-01 08:36:00,89,3,3,0.0,neutral,neutral
+14,daily_shopper_167,LinkedIn,Services,Mechanical Keyboard,TypeFast,TypeFast announced an update to Mechanical Keyboard. Changes seem moderate. 👎 #Disappointed,2024-11-01 08:39:00,10,3,2,-0.5546,negative,neutral
+145,honest_review_128,Reddit,Services,Blender Pro,KitchenAce,The new Blender Pro is a game-changer. So happy with this purchase!,2024-11-01 10:01:00,376,23,31,0.8617,positive,positive
+246,tech_fan_115,Reddit,Appliances,Robot Vacuum,CleanBot,Awful! CleanBot charged me twice and Robot Vacuum never arrived.,2024-11-01 11:45:00,82,7,10,-0.8093,negative,negative
+8,user_0050,Reddit,Accessories,Portable Charger,PowerBox,Neutral review: Portable Charger is average. Neither impressed nor disappointed.,2024-11-01 22:51:00,52,3,1,0.0873,positive,neutral
+56,user_0038,LinkedIn,Electronics,Wireless Earbuds,AudioMax,The Wireless Earbuds I received was damaged and AudioMax refused to replace it. #Review #AudioMax,2024-11-02 22:07:00,16,3,3,-0.7398,negative,negative
+280,user_0066,Twitter,Accessories,Mechanical Keyboard,TypeFast,Regret buying Mechanical Keyboard. The quality is shockingly poor for the price. 👎 #Disappointed,2024-11-03 09:01:00,16,1,3,-0.8741,negative,negative
+390,consumer_voice_364,Twitter,Services,Portable Charger,PowerBox,Using Portable Charger for the first time. More thoughts coming soon.,2024-11-03 12:24:00,83,12,5,0.0,neutral,neutral
+85,happy_customer_433,Facebook,Electronics,Security Camera,SafeHome,The Security Camera I received was damaged and SafeHome refused to replace it.,2024-11-04 12:16:00,123,25,9,-0.7398,negative,negative
+23,user_0020,Reddit,Appliances,Security Camera,SafeHome,Awful! SafeHome charged me twice and Security Camera never arrived.,2024-11-04 12:50:00,179,6,12,-0.8093,negative,negative
+18,user_0105,Facebook,Services,AirPods Pro,SoundWave,SoundWave has a sale on AirPods Pro. Worth checking if you need one.,2024-11-04 16:38:00,26,5,2,0.3584,positive,neutral
+317,user_0068,Instagram,Services,Robot Vacuum,CleanBot,Five stars for Robot Vacuum. Customer service was also top-notch!,2024-11-04 20:32:00,10,0,1,0.8617,positive,positive
+48,user_0166,Instagram,Electronics,Fitness Tracker,FitPlus,Great value for money! Fitness Tracker from FitPlus is simply the best.,2024-11-04 22:29:00,223,37,8,0.8259,positive,positive
+116,gadget_guru_829,Reddit,Electronics,AirPods Pro,SoundWave,Regret buying AirPods Pro. The quality is shockingly poor for the price.,2024-11-05 08:22:00,129,2,9,-0.62,negative,negative
+392,consumer_voice_74,Twitter,Appliances,Wireless Earbuds,AudioMax,Wireless Earbuds exceeded all my expectations. The quality is outstanding!,2024-11-05 13:09:00,95,5,5,0.7913,positive,positive
+10,user_0026,LinkedIn,Electronics,Smart Watch V3,TimeTech,Complete waste of money. Smart Watch V3 is nothing like what was advertised.,2024-11-05 21:15:00,19,3,0,-0.5546,negative,negative
+307,buyer_beware_575,LinkedIn,Services,AirPods Pro,SoundWave,Honestly impressed by SoundWave's commitment to quality. AirPods Pro is flawless.,2024-11-05 23:29:00,469,1,50,0.8957,positive,positive
+172,tech_fan_26,Facebook,Appliances,Blender Pro,KitchenAce,The packaging of Blender Pro was decent. Product itself is standard.,2024-11-06 10:36:00,86,17,6,0.0,neutral,neutral
+54,user_0185,Instagram,Accessories,Coffee Maker Elite,BrewCo,Coffee Maker Elite overheated in minutes. Dangerous product from BrewCo!,2024-11-06 10:53:00,49,4,3,-0.8798,negative,negative
+77,happy_customer_542,Twitter,Software,SmartPhone X12,TechNova,Terrible quality! My SmartPhone X12 broke in just 3 days. Very frustrated.,2024-11-06 14:47:00,23,3,0,-0.8144,negative,negative
+178,user_0069,LinkedIn,Software,SmartPhone X12,TechNova,"Fast delivery, perfect packaging, and an amazing SmartPhone X12. Thank you TechNova! 😤 #Frustrated",2024-11-06 21:41:00,278,33,31,0.8178,positive,positive
+258,user_0058,Instagram,Software,Blender Pro,KitchenAce,Terrible quality! My Blender Pro broke in just 3 days. Very frustrated.,2024-11-07 08:50:00,61,7,6,-0.8144,negative,negative
+141,user_0086,Reddit,Accessories,Blender Pro,KitchenAce,Blender Pro exceeded all my expectations. The quality is outstanding! #UnboxingDay,2024-11-07 16:28:00,308,45,27,0.7913,positive,positive
+230,buyer_beware_774,Instagram,Accessories,Laptop Z5,CompuMax,Absolutely love Laptop Z5! Best purchase I've made all year. Highly recommend!,2024-11-07 20:58:00,492,10,7,0.9811,positive,positive
+97,tech_fan_251,Reddit,Electronics,Portable Charger,PowerBox,So-so experience with PowerBox. Portable Charger is okay for the price.,2024-11-08 21:41:00,3,0,1,0.0,neutral,neutral
+17,user_0054,Instagram,Accessories,Coffee Maker Elite,BrewCo,Loved every bit of using Coffee Maker Elite. Will be a loyal customer forever.,2024-11-08 23:00:00,341,38,42,0.7039,positive,positive
+2,happy_customer_258,Instagram,Services,Security Camera,SafeHome,"So smooth, so fast, so reliable – Security Camera is unbeatable. #UnboxingDay",2024-11-08 23:38:00,101,4,5,0.9633,positive,positive
+183,user_0114,Instagram,Appliances,Mechanical Keyboard,TypeFast,Hidden charges and terrible Mechanical Keyboard quality. TypeFast is a scam!,2024-11-09 10:40:00,75,11,9,-0.8259,negative,negative
+378,tech_fan_759,LinkedIn,Appliances,"Smart TV 55""",ViewTech,"Great value for money! Smart TV 55"" from ViewTech is simply the best.",2024-11-09 13:47:00,379,44,13,0.8259,positive,positive
+318,user_0179,Reddit,Accessories,Security Camera,SafeHome,Incredible experience with SafeHome. Will definitely buy again.,2024-11-09 15:27:00,458,48,54,0.6044,positive,positive
+363,consumer_voice_389,Reddit,Appliances,Fitness Tracker,FitPlus,Amazing customer support from FitPlus when setting up Fitness Tracker.,2024-11-10 08:00:00,380,32,12,0.6351,positive,positive
+53,user_0099,Instagram,Software,Coffee Maker Elite,BrewCo,Coffee Maker Elite exceeded all my expectations. The quality is outstanding!,2024-11-10 10:47:00,274,48,11,0.7913,positive,positive
+165,user_0173,LinkedIn,Services,Laptop Z5,CompuMax,CompuMax ignored my complaint about a defective Laptop Z5. Shocking! 👎 #Disappointed,2024-11-10 12:25:00,157,19,18,-0.9757,negative,negative
+15,gadget_guru_604,Facebook,Electronics,Gaming Mouse,PixelGear,Comparing Gaming Mouse with similar items before making a decision.,2024-11-10 14:16:00,50,2,4,0.0,neutral,neutral
+138,user_0130,Twitter,Appliances,Coffee Maker Elite,BrewCo,Amazing customer support from BrewCo when setting up Coffee Maker Elite. #Review #BrewCo,2024-11-10 16:32:00,203,34,15,0.6351,positive,positive
+157,honest_review_471,LinkedIn,Electronics,Smart Watch V3,TimeTech,Just got my Smart Watch V3 and I'm blown away. TimeTech really delivered.,2024-11-10 18:25:00,66,12,5,0.3452,positive,positive
+26,daily_shopper_651,Instagram,Accessories,AirPods Pro,SoundWave,The AirPods Pro I received was damaged and SoundWave refused to replace it.,2024-11-10 20:38:00,130,3,12,-0.7398,negative,negative
+367,honest_review_619,Instagram,Software,Wireless Earbuds,AudioMax,Mixed feelings about Wireless Earbuds. Does the job but nothing special.,2024-11-10 23:14:00,23,4,0,0.0,neutral,neutral
+106,happy_customer_391,LinkedIn,Electronics,Fitness Tracker,FitPlus,The new Fitness Tracker is a game-changer. So happy with this purchase! 😤 #Frustrated,2024-11-11 09:56:00,26,1,1,0.6351,positive,positive
+98,consumer_voice_702,LinkedIn,Services,Wireless Earbuds,AudioMax,Shipping took 3 weeks and Wireless Earbuds arrived broken. Unacceptable! #Review #AudioMax,2024-11-11 11:04:00,32,4,4,-0.8483,negative,negative
+73,happy_customer_739,Reddit,Electronics,Blender Pro,KitchenAce,KitchenAce announced an update to Blender Pro. Changes seem moderate.,2024-11-11 13:44:00,30,6,1,0.0,neutral,neutral
+176,daily_shopper_285,Instagram,Services,Wireless Earbuds,AudioMax,Wireless Earbuds overheated in minutes. Dangerous product from AudioMax!,2024-11-11 16:41:00,15,0,2,-0.8798,negative,negative
+373,user_0129,LinkedIn,Electronics,Portable Charger,PowerBox,Deeply disappointed with Portable Charger. Stopped working within a week.,2024-11-12 08:05:00,18,0,1,-0.671,negative,negative
+7,user_0110,LinkedIn,Appliances,Portable Charger,PowerBox,Terrible quality! My Portable Charger broke in just 3 days. Very frustrated. #Review #PowerBox,2024-11-12 09:32:00,60,4,7,-0.8144,negative,negative
+139,tech_fan_282,Reddit,Software,Coffee Maker Elite,BrewCo,Amazing customer support from BrewCo when setting up Coffee Maker Elite. #UnboxingDay,2024-11-12 15:07:00,409,47,27,0.6351,positive,positive
+222,user_0172,Reddit,Services,AirPods Pro,SoundWave,Absolutely love AirPods Pro! Best purchase I've made all year. Highly recommend!,2024-11-12 19:51:00,441,42,28,0.9811,positive,positive
+351,gadget_guru_430,Twitter,Electronics,Gaming Mouse,PixelGear,So-so experience with PixelGear. Gaming Mouse is okay for the price. 🔥 #MustHave,2024-11-12 22:45:00,84,11,11,0.0,neutral,neutral
+6,user_0113,Twitter,Electronics,Air Purifier,FreshAir,FreshAir has the worst customer service I've ever experienced. Avoid Air Purifier! #Review #FreshAir,2024-11-13 07:37:00,141,7,18,-0.8617,negative,negative
+1,user_0002,Facebook,Services,Air Purifier,FreshAir,Never buying from FreshAir again. Air Purifier was a total letdown.,2024-11-13 10:18:00,111,5,7,-0.5546,negative,negative
+249,real_opinion_906,Twitter,Electronics,Fitness Tracker,FitPlus,The Fitness Tracker has some good points and some not-so-good ones. 😤 #Frustrated,2024-11-13 11:36:00,62,12,5,-0.1732,negative,neutral
+76,user_0163,Reddit,Services,Robot Vacuum,CleanBot,Complete waste of money. Robot Vacuum is nothing like what was advertised. 😤 #Frustrated,2024-11-13 19:41:00,20,2,3,-0.8259,negative,negative
+123,user_0040,Facebook,Electronics,Gaming Mouse,PixelGear,Incredible experience with PixelGear. Will definitely buy again. 😊 #Happy,2024-11-13 22:12:00,115,4,4,0.8337,positive,positive
+231,user_0164,Twitter,Accessories,Coffee Maker Elite,BrewCo,Amazing customer support from BrewCo when setting up Coffee Maker Elite. 🔥 #MustHave,2024-11-14 22:06:00,224,44,14,0.6351,positive,positive
+110,user_0010,Reddit,Electronics,Portable Charger,PowerBox,Great value for money! Portable Charger from PowerBox is simply the best.,2024-11-15 09:25:00,441,5,27,0.8259,positive,positive
+201,gadget_guru_7,Twitter,Software,Security Camera,SafeHome,Can't stop recommending Security Camera to everyone I know. Totally worth it!,2024-11-15 16:16:00,184,32,15,0.4522,positive,positive
+391,user_0004,LinkedIn,Appliances,Coffee Maker Elite,BrewCo,"So smooth, so fast, so reliable – Coffee Maker Elite is unbeatable. 🔥 #MustHave",2024-11-15 18:31:00,405,61,38,0.9633,positive,positive
+224,daily_shopper_197,Instagram,Services,Security Camera,SafeHome,Honestly impressed by SafeHome's commitment to quality. Security Camera is flawless. 🔥 #MustHave,2024-11-16 10:59:00,288,12,37,0.8957,positive,positive
+182,user_0158,Instagram,Software,Coffee Maker Elite,BrewCo,Buyer beware! Coffee Maker Elite looks nothing like the photos. False advertising! #UnboxingDay,2024-11-16 14:03:00,170,7,14,-0.8093,negative,negative
+251,user_0085,Twitter,Software,Laptop Z5,CompuMax,My Laptop Z5 works fine but the instructions were a bit confusing. #UnboxingDay,2024-11-16 15:05:00,47,10,5,0.0,neutral,neutral
+221,consumer_voice_168,Instagram,Software,Coffee Maker Elite,BrewCo,Can't stop recommending Coffee Maker Elite to everyone I know. Totally worth it!,2024-11-16 15:15:00,369,63,38,0.4522,positive,positive
+340,happy_customer_480,Twitter,Electronics,AirPods Pro,SoundWave,So-so experience with SoundWave. AirPods Pro is okay for the price. 😤 #Frustrated,2024-11-16 17:27:00,94,3,1,-0.5005,negative,neutral
+96,user_0114,LinkedIn,Electronics,AirPods Pro,SoundWave,Shipping took 3 weeks and AirPods Pro arrived broken. Unacceptable!,2024-11-16 23:37:00,27,3,4,-0.8483,negative,negative
+130,user_0172,Instagram,Appliances,Blender Pro,KitchenAce,Honestly impressed by KitchenAce's commitment to quality. Blender Pro is flawless.,2024-11-17 14:01:00,163,6,20,0.8957,positive,positive
+166,user_0158,Twitter,Services,Blender Pro,KitchenAce,Buyer beware! Blender Pro looks nothing like the photos. False advertising! #Review #KitchenAce,2024-11-17 17:43:00,28,3,4,-0.8093,negative,negative
+184,real_opinion_966,Instagram,Appliances,Wireless Earbuds,AudioMax,Thrilled with Wireless Earbuds! The features are exactly what I needed.,2024-11-17 20:44:00,281,30,34,0.5546,positive,positive
+140,tech_fan_224,LinkedIn,Appliances,Gaming Mouse,PixelGear,The Gaming Mouse has some good points and some not-so-good ones.,2024-11-17 23:17:00,10,3,0,0.3584,positive,neutral
+365,user_0067,Instagram,Services,Laptop Z5,CompuMax,CompuMax has a sale on Laptop Z5. Worth checking if you need one.,2024-11-18 08:27:00,35,8,2,0.3584,positive,neutral
+370,honest_review_550,Facebook,Services,Smart Watch V3,TimeTech,Using Smart Watch V3 for the first time. More thoughts coming soon.,2024-11-18 10:24:00,32,4,0,0.0,neutral,neutral
+297,user_0174,LinkedIn,Services,Coffee Maker Elite,BrewCo,Received Coffee Maker Elite from BrewCo today. Setup was straightforward.,2024-11-18 12:46:00,9,2,0,0.0,neutral,neutral
+170,daily_shopper_197,Facebook,Accessories,Blender Pro,KitchenAce,My life changed after getting Blender Pro. No exaggeration!,2024-11-18 17:11:00,235,34,10,0.0,neutral,positive
+122,real_opinion_736,Reddit,Services,Laptop Z5,CompuMax,CompuMax has the worst customer service I've ever experienced. Avoid Laptop Z5!,2024-11-18 17:52:00,32,1,5,-0.8617,negative,negative
+302,gadget_guru_575,Reddit,Accessories,Mechanical Keyboard,TypeFast,Complete waste of money. Mechanical Keyboard is nothing like what was advertised.,2024-11-18 18:11:00,114,1,8,-0.5546,negative,negative
+190,real_opinion_324,Facebook,Electronics,Gaming Mouse,PixelGear,PixelGear announced an update to Gaming Mouse. Changes seem moderate.,2024-11-18 19:05:00,87,17,2,0.0,neutral,neutral
+74,user_0019,Instagram,Services,Gaming Mouse,PixelGear,Awful! PixelGear charged me twice and Gaming Mouse never arrived.,2024-11-18 19:42:00,166,9,15,-0.8093,negative,negative
+326,user_0071,Instagram,Accessories,Wireless Earbuds,AudioMax,Mixed feelings about Wireless Earbuds. Does the job but nothing special. #UnboxingDay,2024-11-18 23:19:00,52,0,2,0.0,neutral,neutral
+219,user_0044,LinkedIn,Appliances,Blender Pro,KitchenAce,"Fast delivery, perfect packaging, and an amazing Blender Pro. Thank you KitchenAce!",2024-11-19 07:18:00,211,24,24,0.9354,positive,positive
+198,gadget_guru_559,Facebook,Electronics,Fitness Tracker,FitPlus,Mixed feelings about Fitness Tracker. Does the job but nothing special.,2024-11-19 14:16:00,26,2,0,0.0,neutral,neutral
+135,user_0130,Twitter,Accessories,Blender Pro,KitchenAce,KitchenAce ignored my complaint about a defective Blender Pro. Shocking!,2024-11-19 22:02:00,162,24,11,-0.9178,negative,negative
+389,real_opinion_33,Facebook,Electronics,Gaming Mouse,PixelGear,My life changed after getting Gaming Mouse. No exaggeration! 😤 #Frustrated,2024-11-19 22:58:00,232,2,1,0.367,positive,positive
+376,user_0070,Reddit,Services,AirPods Pro,SoundWave,"So smooth, so fast, so reliable – AirPods Pro is unbeatable.",2024-11-20 07:30:00,80,17,3,0.9633,positive,positive
+82,consumer_voice_651,Reddit,Accessories,Gaming Mouse,PixelGear,Awful! PixelGear charged me twice and Gaming Mouse never arrived. #UnboxingDay,2024-11-20 15:00:00,144,27,1,-0.8093,negative,negative
+188,user_0024,Reddit,Accessories,Wireless Earbuds,AudioMax,Never buying from AudioMax again. Wireless Earbuds was a total letdown.,2024-11-20 15:52:00,0,0,0,-0.5546,negative,negative
+275,user_0039,Instagram,Appliances,Coffee Maker Elite,BrewCo,The new Coffee Maker Elite is a game-changer. So happy with this purchase!,2024-11-20 17:20:00,231,17,7,0.8617,positive,positive
+207,honest_review_634,Facebook,Electronics,Mechanical Keyboard,TypeFast,Deeply disappointed with Mechanical Keyboard. Stopped working within a week.,2024-11-22 07:01:00,135,23,8,-0.671,negative,negative
+202,user_0009,Facebook,Services,Security Camera,SafeHome,My Security Camera works fine but the instructions were a bit confusing. 😤 #Frustrated,2024-11-22 08:36:00,28,5,1,-0.5005,negative,neutral
+150,user_0163,Twitter,Software,Fitness Tracker,FitPlus,FitPlus has a sale on Fitness Tracker. Worth checking if you need one.,2024-11-22 20:52:00,73,2,2,0.3584,positive,neutral
+354,gadget_guru_604,LinkedIn,Services,Robot Vacuum,CleanBot,CleanBot has a sale on Robot Vacuum. Worth checking if you need one.,2024-11-23 08:59:00,81,3,7,0.3584,positive,neutral
+90,honest_review_345,LinkedIn,Software,Mechanical Keyboard,TypeFast,TypeFast has a sale on Mechanical Keyboard. Worth checking if you need one.,2024-11-23 11:56:00,53,10,1,0.3584,positive,neutral
+177,user_0096,Facebook,Electronics,Portable Charger,PowerBox,Hidden charges and terrible Portable Charger quality. PowerBox is a scam! 😊 #Happy,2024-11-23 12:59:00,9,1,1,-0.5883,negative,negative
+268,user_0139,Twitter,Services,Blender Pro,KitchenAce,KitchenAce has a sale on Blender Pro. Worth checking if you need one.,2024-11-23 14:20:00,31,6,2,0.3584,positive,neutral
+39,gadget_guru_981,Twitter,Software,Wireless Earbuds,AudioMax,The new Wireless Earbuds is a game-changer. So happy with this purchase! 🔥 #MustHave,2024-11-23 14:31:00,112,8,13,0.8617,positive,positive
+42,happy_customer_611,LinkedIn,Electronics,Security Camera,SafeHome,Anyone else tried the latest Security Camera? Looking for honest opinions.,2024-11-23 15:53:00,10,3,0,0.0,neutral,neutral
+70,user_0075,Reddit,Appliances,Air Purifier,FreshAir,FreshAir ignored my complaint about a defective Air Purifier. Shocking!,2024-11-23 22:30:00,62,7,8,-0.9178,negative,negative
+304,user_0154,Twitter,Software,Blender Pro,KitchenAce,Honestly impressed by KitchenAce's commitment to quality. Blender Pro is flawless.,2024-11-23 22:36:00,451,30,30,0.8957,positive,positive
+252,gadget_guru_349,Twitter,Appliances,Mechanical Keyboard,TypeFast,Thrilled with Mechanical Keyboard! The features are exactly what I needed.,2024-11-24 09:45:00,48,0,3,0.5546,positive,positive
+132,user_0063,Twitter,Appliances,Robot Vacuum,CleanBot,Thrilled with Robot Vacuum! The features are exactly what I needed.,2024-11-24 10:49:00,147,7,9,0.5546,positive,positive
+234,user_0143,Twitter,Services,SmartPhone X12,TechNova,Hidden charges and terrible SmartPhone X12 quality. TechNova is a scam! 👎 #Disappointed,2024-11-24 19:00:00,180,13,6,-0.9468,negative,negative
+226,daily_shopper_167,Reddit,Services,Mechanical Keyboard,TypeFast,Incredible experience with TypeFast. Will definitely buy again.,2024-11-24 19:04:00,229,38,15,0.6044,positive,positive
+196,honest_review_388,Facebook,Software,Air Purifier,FreshAir,Complete waste of money. Air Purifier is nothing like what was advertised.,2024-11-24 22:03:00,88,12,12,-0.5546,negative,negative
+12,user_0030,LinkedIn,Services,Coffee Maker Elite,BrewCo,The packaging of Coffee Maker Elite was decent. Product itself is standard.,2024-11-24 22:09:00,24,2,1,0.0,neutral,neutral
+112,honest_review_388,Twitter,Software,Wireless Earbuds,AudioMax,My Wireless Earbuds works fine but the instructions were a bit confusing.,2024-11-25 10:15:00,55,9,6,0.0,neutral,neutral
+306,user_0133,Facebook,Electronics,Laptop Z5,CompuMax,Laptop Z5 exceeded all my expectations. The quality is outstanding!,2024-11-25 13:52:00,321,18,38,0.7913,positive,positive
+346,daily_shopper_792,LinkedIn,Electronics,Blender Pro,KitchenAce,Awful! KitchenAce charged me twice and Blender Pro never arrived.,2024-11-25 14:30:00,88,12,2,-0.8093,negative,negative
+63,user_0118,LinkedIn,Services,Blender Pro,KitchenAce,Shipping took 3 weeks and Blender Pro arrived broken. Unacceptable! #Review #KitchenAce,2024-11-25 17:38:00,64,0,1,-0.8483,negative,negative
+281,tech_fan_31,Instagram,Accessories,AirPods Pro,SoundWave,Can't stop recommending AirPods Pro to everyone I know. Totally worth it! 👎 #Disappointed,2024-11-25 19:31:00,15,3,2,-0.1366,negative,positive
+218,user_0014,Twitter,Accessories,Gaming Mouse,PixelGear,Received Gaming Mouse from PixelGear today. Setup was straightforward. 😊 #Happy,2024-11-25 21:35:00,71,13,1,0.4621,positive,neutral
+291,buyer_beware_143,LinkedIn,Accessories,Gaming Mouse,PixelGear,Just got my Gaming Mouse and I'm blown away. PixelGear really delivered.,2024-11-25 22:41:00,162,11,17,0.3452,positive,positive
+75,buyer_beware_142,Instagram,Software,"Smart TV 55""",ViewTech,"Smart TV 55"" exceeded all my expectations. The quality is outstanding!",2024-11-26 10:33:00,466,58,0,0.7913,positive,positive
+242,user_0017,Reddit,Accessories,Blender Pro,KitchenAce,Just unboxed my Blender Pro. Will share my full review after using it.,2024-11-26 13:27:00,13,1,1,0.0,neutral,neutral
+341,user_0176,Instagram,Electronics,Robot Vacuum,CleanBot,My life changed after getting Robot Vacuum. No exaggeration! 😤 #Frustrated,2024-11-26 15:56:00,375,11,23,0.367,positive,positive
+58,daily_shopper_104,LinkedIn,Electronics,Smart Watch V3,TimeTech,TimeTech announced an update to Smart Watch V3. Changes seem moderate.,2024-11-26 16:55:00,75,13,4,0.0,neutral,neutral
+295,user_0180,LinkedIn,Software,Coffee Maker Elite,BrewCo,BrewCo has a sale on Coffee Maker Elite. Worth checking if you need one. 🔥 #MustHave,2024-11-26 20:10:00,52,7,6,0.3584,positive,neutral
+119,user_0191,Facebook,Software,Mechanical Keyboard,TypeFast,Five stars for Mechanical Keyboard. Customer service was also top-notch!,2024-11-26 23:33:00,312,20,23,0.8617,positive,positive
+247,honest_review_471,Facebook,Accessories,"Smart TV 55""",ViewTech,"Regret buying Smart TV 55"". The quality is shockingly poor for the price.",2024-11-27 09:40:00,196,5,12,-0.62,negative,negative
+381,daily_shopper_380,Instagram,Services,Coffee Maker Elite,BrewCo,Hidden charges and terrible Coffee Maker Elite quality. BrewCo is a scam! 🔥 #MustHave,2024-11-27 17:39:00,168,19,22,-0.8259,negative,negative
+374,real_opinion_323,Twitter,Services,"Smart TV 55""",ViewTech,"My Smart TV 55"" works fine but the instructions were a bit confusing. 🔥 #MustHave",2024-11-27 19:27:00,40,0,3,0.0,neutral,neutral
+276,happy_customer_966,Instagram,Software,Security Camera,SafeHome,Received Security Camera from SafeHome today. Setup was straightforward. 😊 #Happy,2024-11-27 21:20:00,52,1,5,0.4621,positive,neutral
+314,user_0189,Reddit,Services,Air Purifier,FreshAir,So-so experience with FreshAir. Air Purifier is okay for the price. #Review #FreshAir,2024-11-28 08:58:00,46,3,2,0.0,neutral,neutral
+92,consumer_voice_960,Twitter,Electronics,Fitness Tracker,FitPlus,Fitness Tracker exceeded all my expectations. The quality is outstanding!,2024-11-28 09:42:00,108,20,10,0.7913,positive,positive
+156,tech_fan_914,Reddit,Software,Smart Watch V3,TimeTech,Using Smart Watch V3 for the first time. More thoughts coming soon.,2024-11-28 09:44:00,7,0,1,0.0,neutral,neutral
+327,user_0042,Reddit,Accessories,Fitness Tracker,FitPlus,My Fitness Tracker works fine but the instructions were a bit confusing.,2024-11-28 11:20:00,91,5,12,0.0,neutral,neutral
+236,consumer_voice_687,Twitter,Appliances,Fitness Tracker,FitPlus,Buyer beware! Fitness Tracker looks nothing like the photos. False advertising! 😤 #Frustrated,2024-11-28 12:52:00,172,19,19,-0.9322,negative,negative
+179,user_0173,Facebook,Services,Coffee Maker Elite,BrewCo,Coffee Maker Elite exceeded all my expectations. The quality is outstanding!,2024-11-28 15:45:00,95,0,11,0.7913,positive,positive
+81,user_0122,Reddit,Services,Coffee Maker Elite,BrewCo,Extremely poor experience. Coffee Maker Elite doesn't even function properly.,2024-11-28 16:12:00,98,15,1,-0.6351,negative,negative
+99,buyer_beware_552,Twitter,Services,Portable Charger,PowerBox,"Fast delivery, perfect packaging, and an amazing Portable Charger. Thank you PowerBox!",2024-11-28 23:38:00,220,6,25,0.9354,positive,positive
+44,consumer_voice_651,Twitter,Appliances,Smart Watch V3,TimeTech,My life changed after getting Smart Watch V3. No exaggeration! 😊 #Happy,2024-11-29 15:49:00,188,10,19,-0.3364,negative,positive
+80,gadget_guru_204,Facebook,Services,Wireless Earbuds,AudioMax,Shipping took 3 weeks and Wireless Earbuds arrived broken. Unacceptable! #Review #AudioMax,2024-11-29 16:43:00,139,5,2,-0.8483,negative,negative
+137,buyer_beware_409,Reddit,Electronics,Blender Pro,KitchenAce,My life changed after getting Blender Pro. No exaggeration! #UnboxingDay,2024-11-29 22:40:00,93,4,1,0.0,neutral,positive
+309,consumer_voice_474,LinkedIn,Software,Coffee Maker Elite,BrewCo,Can't stop recommending Coffee Maker Elite to everyone I know. Totally worth it!,2024-11-30 08:11:00,141,12,4,0.4522,positive,positive
+197,gadget_guru_891,Twitter,Services,Fitness Tracker,FitPlus,Honestly impressed by FitPlus's commitment to quality. Fitness Tracker is flawless. 👎 #Disappointed,2024-11-30 14:54:00,115,9,4,0.6778,positive,positive
+161,user_0069,Facebook,Accessories,Wireless Earbuds,AudioMax,Returns process for AudioMax is a nightmare. Stuck with a broken Wireless Earbuds.,2024-11-30 16:34:00,2,0,1,-0.868,negative,negative
+347,honest_review_105,Facebook,Appliances,SmartPhone X12,TechNova,Complete waste of money. SmartPhone X12 is nothing like what was advertised.,2024-11-30 22:55:00,42,1,6,-0.5546,negative,negative
+118,user_0176,Twitter,Services,Air Purifier,FreshAir,Using Air Purifier for the first time. More thoughts coming soon. 👎 #Disappointed,2024-11-30 23:09:00,7,1,0,-0.5546,negative,neutral
+320,user_0134,Facebook,Appliances,Mechanical Keyboard,TypeFast,Never buying from TypeFast again. Mechanical Keyboard was a total letdown. #Review #TypeFast,2024-12-01 09:21:00,70,10,4,-0.5546,negative,negative
+388,user_0119,Twitter,Accessories,"Smart TV 55""",ViewTech,"Complete waste of money. Smart TV 55"" is nothing like what was advertised.",2024-12-01 18:02:00,56,12,7,-0.5546,negative,negative
+400,user_0069,Facebook,Software,Portable Charger,PowerBox,Terrible quality! My Portable Charger broke in just 3 days. Very frustrated.,2024-12-01 19:22:00,150,6,13,-0.8144,negative,negative
+383,daily_shopper_47,Twitter,Appliances,Robot Vacuum,CleanBot,My life changed after getting Robot Vacuum. No exaggeration!,2024-12-01 21:28:00,183,19,15,0.0,neutral,positive
+393,tech_fan_693,Twitter,Appliances,Fitness Tracker,FitPlus,FitPlus has a sale on Fitness Tracker. Worth checking if you need one. #UnboxingDay,2024-12-01 22:13:00,75,5,10,0.3584,positive,neutral
+3,user_0030,Instagram,Services,Security Camera,SafeHome,My Security Camera works fine but the instructions were a bit confusing. 😤 #Frustrated,2024-12-02 07:07:00,46,4,1,-0.5005,negative,neutral
+65,user_0165,Twitter,Appliances,Laptop Z5,CompuMax,CompuMax announced an update to Laptop Z5. Changes seem moderate.,2024-12-02 09:30:00,44,6,2,0.0,neutral,neutral
+107,user_0059,Facebook,Software,Mechanical Keyboard,TypeFast,Can't stop recommending Mechanical Keyboard to everyone I know. Totally worth it!,2024-12-02 21:26:00,139,6,16,0.4522,positive,positive
+51,user_0114,Reddit,Appliances,Blender Pro,KitchenAce,KitchenAce has a sale on Blender Pro. Worth checking if you need one.,2024-12-02 21:50:00,2,0,1,0.3584,positive,neutral
+11,user_0195,Twitter,Software,AirPods Pro,SoundWave,So-so experience with SoundWave. AirPods Pro is okay for the price. 🔥 #MustHave,2024-12-02 22:13:00,51,0,2,0.0,neutral,neutral
+349,daily_shopper_792,LinkedIn,Electronics,AirPods Pro,SoundWave,The AirPods Pro has some good points and some not-so-good ones.,2024-12-03 07:06:00,51,6,0,0.3584,positive,neutral
+89,user_0199,Reddit,Accessories,Laptop Z5,CompuMax,Absolutely love Laptop Z5! Best purchase I've made all year. Highly recommend!,2024-12-03 10:06:00,120,17,4,0.9811,positive,positive
+288,user_0029,Instagram,Services,Smart Watch V3,TimeTech,The packaging of Smart Watch V3 was decent. Product itself is standard.,2024-12-03 16:11:00,62,0,1,0.0,neutral,neutral
+241,happy_customer_697,LinkedIn,Accessories,Security Camera,SafeHome,Awful! SafeHome charged me twice and Security Camera never arrived.,2024-12-03 23:07:00,146,3,8,-0.8093,negative,negative
+164,gadget_guru_715,LinkedIn,Software,Security Camera,SafeHome,"Fast delivery, perfect packaging, and an amazing Security Camera. Thank you SafeHome!",2024-12-04 08:02:00,19,1,2,0.9354,positive,positive
+331,user_0149,Reddit,Services,Portable Charger,PowerBox,Anyone else tried the latest Portable Charger? Looking for honest opinions. 🔥 #MustHave,2024-12-04 16:10:00,8,0,1,0.0,neutral,neutral
+28,buyer_beware_253,Facebook,Services,Mechanical Keyboard,TypeFast,TypeFast has a sale on Mechanical Keyboard. Worth checking if you need one.,2024-12-04 16:42:00,52,5,6,0.3584,positive,neutral
+284,user_0164,LinkedIn,Appliances,Blender Pro,KitchenAce,Ordered Blender Pro last week. Tracking shows it's out for delivery.,2024-12-04 17:24:00,34,2,0,0.0,neutral,neutral
+313,user_0015,Instagram,Appliances,Blender Pro,KitchenAce,Received Blender Pro from KitchenAce today. Setup was straightforward.,2024-12-04 19:08:00,99,16,9,0.0,neutral,neutral
+261,real_opinion_787,LinkedIn,Services,Security Camera,SafeHome,Incredible experience with SafeHome. Will definitely buy again.,2024-12-04 20:27:00,359,51,5,0.6044,positive,positive
+160,user_0025,Twitter,Accessories,Air Purifier,FreshAir,Absolutely love Air Purifier! Best purchase I've made all year. Highly recommend! 🔥 #MustHave,2024-12-04 21:15:00,110,18,5,0.9811,positive,positive
+13,user_0036,LinkedIn,Electronics,SmartPhone X12,TechNova,Deeply disappointed with SmartPhone X12. Stopped working within a week. 🔥 #MustHave,2024-12-04 23:10:00,14,0,0,-0.671,negative,negative
+127,consumer_voice_624,Instagram,Accessories,Wireless Earbuds,AudioMax,Never buying from AudioMax again. Wireless Earbuds was a total letdown.,2024-12-04 23:26:00,41,3,6,-0.5546,negative,negative
+394,user_0086,Facebook,Appliances,SmartPhone X12,TechNova,"Fast delivery, perfect packaging, and an amazing SmartPhone X12. Thank you TechNova! #UnboxingDay",2024-12-05 08:57:00,293,9,3,0.9354,positive,positive
+262,consumer_voice_364,Twitter,Accessories,"Smart TV 55""",ViewTech,"Smart TV 55"" exceeded all my expectations. The quality is outstanding!",2024-12-05 13:51:00,79,10,6,0.7913,positive,positive
+305,user_0086,Instagram,Appliances,Air Purifier,FreshAir,Just unboxed my Air Purifier. Will share my full review after using it.,2024-12-06 11:07:00,96,14,2,0.0,neutral,neutral
+36,user_0040,Facebook,Appliances,Coffee Maker Elite,BrewCo,So-so experience with BrewCo. Coffee Maker Elite is okay for the price.,2024-12-06 22:40:00,30,4,3,0.0,neutral,neutral
+124,consumer_voice_960,Reddit,Appliances,Blender Pro,KitchenAce,So-so experience with KitchenAce. Blender Pro is okay for the price.,2024-12-07 08:42:00,43,9,1,0.0,neutral,neutral
+330,happy_customer_882,Instagram,Appliances,Smart Watch V3,TimeTech,Deeply disappointed with Smart Watch V3. Stopped working within a week.,2024-12-07 13:01:00,173,0,20,-0.671,negative,negative
+108,user_0004,Instagram,Accessories,AirPods Pro,SoundWave,My life changed after getting AirPods Pro. No exaggeration!,2024-12-07 16:02:00,112,12,1,0.0,neutral,positive
+290,user_0052,Facebook,Accessories,"Smart TV 55""",ViewTech,"Complete waste of money. Smart TV 55"" is nothing like what was advertised.",2024-12-07 18:04:00,95,12,9,-0.5546,negative,negative
+52,user_0181,Reddit,Accessories,Coffee Maker Elite,BrewCo,The Coffee Maker Elite I received was damaged and BrewCo refused to replace it.,2024-12-07 18:27:00,190,35,10,-0.7398,negative,negative
+285,user_0052,Instagram,Appliances,SmartPhone X12,TechNova,The packaging of SmartPhone X12 was decent. Product itself is standard. 🔥 #MustHave,2024-12-07 18:49:00,74,7,2,0.0,neutral,neutral
+185,daily_shopper_876,Twitter,Electronics,Mechanical Keyboard,TypeFast,So-so experience with TypeFast. Mechanical Keyboard is okay for the price.,2024-12-07 21:33:00,90,11,1,0.0,neutral,neutral
+4,user_0085,Facebook,Services,AirPods Pro,SoundWave,Can't stop recommending AirPods Pro to everyone I know. Totally worth it!,2024-12-08 11:08:00,337,60,35,0.4522,positive,positive
+384,user_0039,Twitter,Services,Mechanical Keyboard,TypeFast,Returns process for TypeFast is a nightmare. Stuck with a broken Mechanical Keyboard. 😊 #Happy,2024-12-08 13:16:00,187,4,23,-0.6778,negative,negative
+27,user_0170,LinkedIn,Accessories,SmartPhone X12,TechNova,Deeply disappointed with SmartPhone X12. Stopped working within a week.,2024-12-08 13:23:00,110,2,10,-0.671,negative,negative
+399,tech_fan_605,Facebook,Electronics,AirPods Pro,SoundWave,Complete waste of money. AirPods Pro is nothing like what was advertised.,2024-12-09 07:57:00,198,27,16,-0.5546,negative,negative
+212,user_0107,LinkedIn,Appliances,Wireless Earbuds,AudioMax,"So smooth, so fast, so reliable – Wireless Earbuds is unbeatable. 😤 #Frustrated",2024-12-09 08:11:00,475,40,1,0.8937,positive,positive
+227,real_opinion_864,Twitter,Electronics,Blender Pro,KitchenAce,So-so experience with KitchenAce. Blender Pro is okay for the price.,2024-12-09 08:50:00,46,8,4,0.0,neutral,neutral
+299,user_0050,Twitter,Software,Smart Watch V3,TimeTech,Great value for money! Smart Watch V3 from TimeTech is simply the best.,2024-12-09 15:42:00,144,9,7,0.8259,positive,positive
+67,user_0186,LinkedIn,Software,Robot Vacuum,CleanBot,Deeply disappointed with Robot Vacuum. Stopped working within a week.,2024-12-09 21:26:00,13,1,2,-0.671,negative,negative
+66,user_0166,Twitter,Software,Gaming Mouse,PixelGear,Can't stop recommending Gaming Mouse to everyone I know. Totally worth it! 🔥 #MustHave,2024-12-10 08:29:00,45,5,2,0.4522,positive,positive
+55,user_0007,LinkedIn,Accessories,SmartPhone X12,TechNova,Complete waste of money. SmartPhone X12 is nothing like what was advertised. #Review #TechNova,2024-12-10 16:44:00,32,7,0,-0.5546,negative,negative
+348,gadget_guru_734,LinkedIn,Software,Gaming Mouse,PixelGear,Just unboxed my Gaming Mouse. Will share my full review after using it.,2024-12-10 19:25:00,30,1,3,0.0,neutral,neutral
+20,user_0190,LinkedIn,Services,Laptop Z5,CompuMax,CompuMax ignored my complaint about a defective Laptop Z5. Shocking!,2024-12-11 07:07:00,19,1,0,-0.9178,negative,negative
+104,user_0093,Facebook,Accessories,AirPods Pro,SoundWave,Neutral review: AirPods Pro is average. Neither impressed nor disappointed. 🔥 #MustHave,2024-12-11 07:38:00,84,8,0,0.0873,positive,neutral
+323,happy_customer_164,Facebook,Services,Blender Pro,KitchenAce,Just got my Blender Pro and I'm blown away. KitchenAce really delivered.,2024-12-11 12:18:00,49,7,2,0.3452,positive,positive
+229,happy_customer_12,LinkedIn,Services,AirPods Pro,SoundWave,Great value for money! AirPods Pro from SoundWave is simply the best.,2024-12-11 14:28:00,191,25,14,0.8259,positive,positive
+34,gadget_guru_891,LinkedIn,Services,Security Camera,SafeHome,Mixed feelings about Security Camera. Does the job but nothing special.,2024-12-11 14:58:00,15,3,0,0.0,neutral,neutral
+102,real_opinion_966,Reddit,Electronics,Security Camera,SafeHome,Absolutely love Security Camera! Best purchase I've made all year. Highly recommend!,2024-12-11 17:42:00,62,6,5,0.9811,positive,positive
+154,real_opinion_795,LinkedIn,Accessories,Mechanical Keyboard,TypeFast,Hidden charges and terrible Mechanical Keyboard quality. TypeFast is a scam!,2024-12-12 08:52:00,7,0,0,-0.8259,negative,negative
+162,user_0198,LinkedIn,Software,Security Camera,SafeHome,Absolutely love Security Camera! Best purchase I've made all year. Highly recommend!,2024-12-12 13:23:00,283,18,4,0.9811,positive,positive
+105,happy_customer_433,LinkedIn,Appliances,Air Purifier,FreshAir,Absolutely love Air Purifier! Best purchase I've made all year. Highly recommend! 😊 #Happy,2024-12-12 19:04:00,72,0,1,0.993,positive,positive
+49,user_0094,Reddit,Appliances,Coffee Maker Elite,BrewCo,Comparing Coffee Maker Elite with similar items before making a decision.,2024-12-12 19:21:00,3,1,1,0.0,neutral,neutral
+115,user_0162,Instagram,Software,Laptop Z5,CompuMax,Using Laptop Z5 for the first time. More thoughts coming soon.,2024-12-12 21:43:00,72,10,10,0.0,neutral,neutral
+64,honest_review_128,Reddit,Accessories,SmartPhone X12,TechNova,Using SmartPhone X12 for the first time. More thoughts coming soon.,2024-12-13 08:48:00,96,5,7,0.0,neutral,neutral
+159,honest_review_471,Reddit,Software,Robot Vacuum,CleanBot,So-so experience with CleanBot. Robot Vacuum is okay for the price.,2024-12-13 17:12:00,97,5,7,0.0,neutral,neutral
+149,user_0045,Twitter,Accessories,Smart Watch V3,TimeTech,Just unboxed my Smart Watch V3. Will share my full review after using it.,2024-12-13 18:29:00,70,4,9,0.0,neutral,neutral
+45,user_0039,LinkedIn,Appliances,Coffee Maker Elite,BrewCo,Absolutely love Coffee Maker Elite! Best purchase I've made all year. Highly recommend!,2024-12-13 19:25:00,482,91,12,0.9811,positive,positive
+134,user_0185,Twitter,Services,Coffee Maker Elite,BrewCo,"Fast delivery, perfect packaging, and an amazing Coffee Maker Elite. Thank you BrewCo!",2024-12-13 20:11:00,340,10,33,0.9354,positive,positive
+375,user_0149,Facebook,Services,SmartPhone X12,TechNova,Buyer beware! SmartPhone X12 looks nothing like the photos. False advertising! #UnboxingDay,2024-12-14 08:44:00,18,2,0,-0.8093,negative,negative
+167,user_0088,LinkedIn,Services,Wireless Earbuds,AudioMax,My life changed after getting Wireless Earbuds. No exaggeration!,2024-12-14 14:46:00,26,4,3,0.0,neutral,positive
+380,real_opinion_411,Instagram,Electronics,Coffee Maker Elite,BrewCo,Never buying from BrewCo again. Coffee Maker Elite was a total letdown. #UnboxingDay,2024-12-14 22:21:00,91,4,10,-0.5546,negative,negative
+287,daily_shopper_876,Instagram,Services,"Smart TV 55""",ViewTech,"Thrilled with Smart TV 55""! The features are exactly what I needed.",2024-12-15 07:45:00,358,45,36,0.5546,positive,positive
+61,real_opinion_842,Instagram,Accessories,AirPods Pro,SoundWave,Hidden charges and terrible AirPods Pro quality. SoundWave is a scam! #UnboxingDay,2024-12-15 13:27:00,29,4,1,-0.8259,negative,negative
+364,gadget_guru_719,Instagram,Electronics,Air Purifier,FreshAir,Awful! FreshAir charged me twice and Air Purifier never arrived.,2024-12-15 13:49:00,185,12,9,-0.8093,negative,negative
+385,daily_shopper_592,LinkedIn,Software,Mechanical Keyboard,TypeFast,"Fast delivery, perfect packaging, and an amazing Mechanical Keyboard. Thank you TypeFast!",2024-12-15 13:58:00,18,4,2,0.9354,positive,positive
+174,user_0116,Instagram,Electronics,Portable Charger,PowerBox,Portable Charger exceeded all my expectations. The quality is outstanding!,2024-12-15 14:15:00,25,5,4,0.7913,positive,positive
+386,user_0047,Reddit,Accessories,Mechanical Keyboard,TypeFast,Ordered Mechanical Keyboard last week. Tracking shows it's out for delivery.,2024-12-15 16:08:00,59,8,8,0.0,neutral,neutral
+95,user_0065,Reddit,Services,Laptop Z5,CompuMax,Amazing customer support from CompuMax when setting up Laptop Z5.,2024-12-15 17:01:00,89,8,0,0.6351,positive,positive
+343,user_0093,LinkedIn,Software,Portable Charger,PowerBox,Returns process for PowerBox is a nightmare. Stuck with a broken Portable Charger. 🔥 #MustHave,2024-12-15 22:51:00,145,21,14,-0.868,negative,negative
+333,user_0193,Facebook,Services,Smart Watch V3,TimeTech,Just got my Smart Watch V3 and I'm blown away. TimeTech really delivered. #Review #TimeTech,2024-12-15 23:10:00,63,5,0,0.3452,positive,positive
+397,user_0056,Twitter,Appliances,Laptop Z5,CompuMax,The Laptop Z5 I received was damaged and CompuMax refused to replace it.,2024-12-16 09:14:00,96,12,2,-0.7398,negative,negative
+46,user_0178,LinkedIn,Software,AirPods Pro,SoundWave,Never buying from SoundWave again. AirPods Pro was a total letdown.,2024-12-16 10:50:00,144,25,1,-0.5546,negative,negative
+396,real_opinion_68,LinkedIn,Accessories,Wireless Earbuds,AudioMax,AudioMax released the new Wireless Earbuds. Interesting specs on paper. 🔥 #MustHave,2024-12-16 11:50:00,74,5,9,0.0,neutral,neutral
+62,buyer_beware_575,Reddit,Accessories,Robot Vacuum,CleanBot,Absolutely love Robot Vacuum! Best purchase I've made all year. Highly recommend! 😤 #Frustrated,2024-12-16 16:28:00,63,7,4,0.9442,positive,positive
+257,real_opinion_68,Facebook,Appliances,Smart Watch V3,TimeTech,Smart Watch V3 exceeded all my expectations. The quality is outstanding! 👎 #Disappointed,2024-12-16 16:49:00,481,88,1,0.4219,positive,positive
+356,buyer_beware_272,Instagram,Accessories,Laptop Z5,CompuMax,Complete waste of money. Laptop Z5 is nothing like what was advertised. #UnboxingDay,2024-12-16 17:32:00,98,13,9,-0.5546,negative,negative
+321,user_0014,Reddit,Accessories,Laptop Z5,CompuMax,Terrible quality! My Laptop Z5 broke in just 3 days. Very frustrated.,2024-12-16 19:42:00,81,4,11,-0.8144,negative,negative
+215,user_0140,Reddit,Software,Robot Vacuum,CleanBot,"Fast delivery, perfect packaging, and an amazing Robot Vacuum. Thank you CleanBot!",2024-12-16 19:49:00,167,1,20,0.9354,positive,positive
+60,buyer_beware_765,Facebook,Software,AirPods Pro,SoundWave,Honestly impressed by SoundWave's commitment to quality. AirPods Pro is flawless.,2024-12-16 22:18:00,16,1,2,0.8957,positive,positive
+121,user_0180,Facebook,Software,Coffee Maker Elite,BrewCo,Regret buying Coffee Maker Elite. The quality is shockingly poor for the price.,2024-12-17 11:21:00,20,4,1,-0.62,negative,negative
+153,daily_shopper_374,Instagram,Appliances,Mechanical Keyboard,TypeFast,Anyone else tried the latest Mechanical Keyboard? Looking for honest opinions. 😤 #Frustrated,2024-12-18 09:32:00,82,5,9,-0.5005,negative,neutral
+387,user_0082,Instagram,Services,Blender Pro,KitchenAce,Five stars for Blender Pro. Customer service was also top-notch!,2024-12-18 12:48:00,263,8,28,0.8617,positive,positive
+293,user_0073,Facebook,Electronics,SmartPhone X12,TechNova,The new SmartPhone X12 is a game-changer. So happy with this purchase!,2024-12-18 14:40:00,289,6,31,0.8617,positive,positive
+88,real_opinion_33,Reddit,Electronics,SmartPhone X12,TechNova,TechNova ignored my complaint about a defective SmartPhone X12. Shocking!,2024-12-18 14:41:00,16,3,2,-0.9178,negative,negative
+79,daily_shopper_167,Instagram,Appliances,"Smart TV 55""",ViewTech,"Complete waste of money. Smart TV 55"" is nothing like what was advertised. #Review #ViewTech",2024-12-18 19:39:00,174,15,15,-0.5546,negative,negative
+142,real_opinion_736,Reddit,Accessories,Wireless Earbuds,AudioMax,Loved every bit of using Wireless Earbuds. Will be a loyal customer forever.,2024-12-18 20:17:00,327,7,4,0.7039,positive,positive
+169,user_0071,LinkedIn,Appliances,Fitness Tracker,FitPlus,Thrilled with Fitness Tracker! The features are exactly what I needed. 👎 #Disappointed,2024-12-18 22:55:00,434,7,45,0.0,neutral,positive
+117,happy_customer_643,Twitter,Software,SmartPhone X12,TechNova,Incredible experience with TechNova. Will definitely buy again. #Review #TechNova,2024-12-18 23:24:00,236,37,17,0.6044,positive,positive
+35,user_0082,Reddit,Software,"Smart TV 55""",ViewTech,"Amazing customer support from ViewTech when setting up Smart TV 55"".",2024-12-18 23:27:00,425,70,28,0.6351,positive,positive
+319,real_opinion_936,Facebook,Services,Smart Watch V3,TimeTech,Regret buying Smart Watch V3. The quality is shockingly poor for the price.,2024-12-19 19:37:00,26,0,4,-0.62,negative,negative
+136,user_0069,Twitter,Accessories,Security Camera,SafeHome,Five stars for Security Camera. Customer service was also top-notch!,2024-12-20 10:49:00,297,47,21,0.8617,positive,positive
+120,real_opinion_512,Reddit,Accessories,Fitness Tracker,FitPlus,Using Fitness Tracker for the first time. More thoughts coming soon.,2024-12-20 17:04:00,42,1,4,0.0,neutral,neutral
+155,user_0149,Facebook,Software,Mechanical Keyboard,TypeFast,"Fast delivery, perfect packaging, and an amazing Mechanical Keyboard. Thank you TypeFast!",2024-12-21 07:31:00,455,80,34,0.9354,positive,positive
+395,user_0111,Reddit,Services,Blender Pro,KitchenAce,Neutral review: Blender Pro is average. Neither impressed nor disappointed.,2024-12-21 07:56:00,92,9,1,0.0873,positive,neutral
+151,user_0029,Twitter,Services,Wireless Earbuds,AudioMax,The Wireless Earbuds I received was damaged and AudioMax refused to replace it. 👎 #Disappointed,2024-12-21 12:49:00,33,6,4,-0.9178,negative,negative
+148,user_0063,Instagram,Appliances,Robot Vacuum,CleanBot,Thrilled with Robot Vacuum! The features are exactly what I needed.,2024-12-21 12:50:00,185,32,7,0.5546,positive,positive
+352,user_0024,Instagram,Software,Security Camera,SafeHome,Deeply disappointed with Security Camera. Stopped working within a week.,2024-12-21 16:35:00,133,11,3,-0.671,negative,negative
+350,real_opinion_411,Reddit,Accessories,Robot Vacuum,CleanBot,"Fast delivery, perfect packaging, and an amazing Robot Vacuum. Thank you CleanBot!",2024-12-21 16:56:00,260,35,13,0.9354,positive,positive
+274,tech_fan_518,Instagram,Appliances,Portable Charger,PowerBox,Portable Charger exceeded all my expectations. The quality is outstanding!,2024-12-21 19:04:00,303,36,3,0.7913,positive,positive
+180,user_0045,Reddit,Electronics,Mechanical Keyboard,TypeFast,TypeFast released the new Mechanical Keyboard. Interesting specs on paper.,2024-12-21 19:52:00,54,8,5,0.0,neutral,neutral
+111,user_0167,Instagram,Services,Robot Vacuum,CleanBot,Honestly impressed by CleanBot's commitment to quality. Robot Vacuum is flawless.,2024-12-21 20:18:00,58,6,0,0.8957,positive,positive
+329,user_0003,Twitter,Services,Security Camera,SafeHome,Received Security Camera from SafeHome today. Setup was straightforward. 🔥 #MustHave,2024-12-21 20:25:00,54,7,6,0.0,neutral,neutral
+205,happy_customer_995,Twitter,Software,Wireless Earbuds,AudioMax,"So smooth, so fast, so reliable – Wireless Earbuds is unbeatable.",2024-12-22 08:33:00,17,0,0,0.9633,positive,positive
+228,tech_fan_224,Twitter,Electronics,Security Camera,SafeHome,My life changed after getting Security Camera. No exaggeration!,2024-12-22 08:36:00,330,51,21,0.0,neutral,positive
+232,honest_review_550,Instagram,Services,SmartPhone X12,TechNova,Received SmartPhone X12 from TechNova today. Setup was straightforward. 😤 #Frustrated,2024-12-22 10:43:00,21,5,1,-0.5005,negative,neutral
+238,user_0072,Instagram,Accessories,Fitness Tracker,FitPlus,My life changed after getting Fitness Tracker. No exaggeration!,2024-12-22 12:35:00,85,15,4,0.0,neutral,positive
+211,user_0118,Instagram,Services,Mechanical Keyboard,TypeFast,Just got my Mechanical Keyboard and I'm blown away. TypeFast really delivered. 🔥 #MustHave,2024-12-22 17:36:00,500,12,5,0.3452,positive,positive
+377,user_0022,Twitter,Services,Coffee Maker Elite,BrewCo,BrewCo released the new Coffee Maker Elite. Interesting specs on paper. #UnboxingDay,2024-12-22 18:00:00,70,4,1,0.0,neutral,neutral
+204,user_0087,Instagram,Services,Coffee Maker Elite,BrewCo,The Coffee Maker Elite has some good points and some not-so-good ones.,2024-12-22 22:29:00,21,5,2,0.3584,positive,neutral
+283,buyer_beware_598,Facebook,Software,AirPods Pro,SoundWave,Just got my AirPods Pro and I'm blown away. SoundWave really delivered.,2024-12-22 23:15:00,322,2,24,0.3452,positive,positive
+334,gadget_guru_734,Reddit,Electronics,"Smart TV 55""",ViewTech,"Absolutely love Smart TV 55""! Best purchase I've made all year. Highly recommend!",2024-12-23 07:03:00,353,14,26,0.9811,positive,positive
+369,user_0124,LinkedIn,Services,Wireless Earbuds,AudioMax,So-so experience with AudioMax. Wireless Earbuds is okay for the price.,2024-12-23 07:07:00,85,11,7,0.0,neutral,neutral
+210,daily_shopper_47,Reddit,Electronics,Mechanical Keyboard,TypeFast,Received Mechanical Keyboard from TypeFast today. Setup was straightforward.,2024-12-23 08:05:00,51,6,6,0.0,neutral,neutral
+43,user_0011,LinkedIn,Appliances,Gaming Mouse,PixelGear,Gaming Mouse exceeded all my expectations. The quality is outstanding!,2024-12-23 08:48:00,15,1,0,0.7913,positive,positive
+324,user_0158,Reddit,Accessories,Security Camera,SafeHome,Using Security Camera for the first time. More thoughts coming soon.,2024-12-23 09:14:00,45,3,5,0.0,neutral,neutral
+298,user_0052,Facebook,Appliances,Air Purifier,FreshAir,Deeply disappointed with Air Purifier. Stopped working within a week.,2024-12-23 12:38:00,111,5,0,-0.671,negative,negative
+296,user_0151,Twitter,Accessories,AirPods Pro,SoundWave,The packaging of AirPods Pro was decent. Product itself is standard.,2024-12-23 14:10:00,57,1,0,0.0,neutral,neutral
+173,daily_shopper_907,Facebook,Services,Coffee Maker Elite,BrewCo,Thrilled with Coffee Maker Elite! The features are exactly what I needed. 🔥 #MustHave,2024-12-23 15:47:00,245,13,12,0.5546,positive,positive
+30,user_0110,LinkedIn,Software,Coffee Maker Elite,BrewCo,Amazing customer support from BrewCo when setting up Coffee Maker Elite.,2024-12-23 17:29:00,226,28,21,0.6351,positive,positive
+31,user_0172,Twitter,Appliances,Security Camera,SafeHome,The packaging of Security Camera was decent. Product itself is standard.,2024-12-24 09:18:00,65,10,9,0.0,neutral,neutral
+72,gadget_guru_221,Facebook,Accessories,Coffee Maker Elite,BrewCo,Returns process for BrewCo is a nightmare. Stuck with a broken Coffee Maker Elite.,2024-12-24 22:55:00,38,7,4,-0.868,negative,negative
+195,user_0032,LinkedIn,Services,Security Camera,SafeHome,The Security Camera I received was damaged and SafeHome refused to replace it. 😊 #Happy,2024-12-24 23:14:00,105,9,4,-0.4219,negative,negative
+303,tech_fan_759,LinkedIn,Appliances,Smart Watch V3,TimeTech,Neutral review: Smart Watch V3 is average. Neither impressed nor disappointed. #UnboxingDay,2024-12-25 10:05:00,85,11,8,0.0873,positive,neutral
+294,user_0128,Twitter,Accessories,Smart Watch V3,TimeTech,The new Smart Watch V3 is a game-changer. So happy with this purchase! #Review #TimeTech,2024-12-25 17:28:00,5,1,0,0.8617,positive,positive
+199,gadget_guru_285,Instagram,Accessories,Blender Pro,KitchenAce,Terrible quality! My Blender Pro broke in just 3 days. Very frustrated. 🔥 #MustHave,2024-12-26 08:55:00,18,1,1,-0.8144,negative,negative
+9,user_0056,Instagram,Appliances,Fitness Tracker,FitPlus,Loved every bit of using Fitness Tracker. Will be a loyal customer forever.,2024-12-26 10:03:00,206,21,25,0.7039,positive,positive
+245,tech_fan_693,Twitter,Accessories,"Smart TV 55""",ViewTech,"Loved every bit of using Smart TV 55"". Will be a loyal customer forever.",2024-12-26 10:08:00,492,96,50,0.7039,positive,positive
+29,daily_shopper_722,Twitter,Accessories,Laptop Z5,CompuMax,My life changed after getting Laptop Z5. No exaggeration!,2024-12-26 12:39:00,291,19,25,0.0,neutral,positive
+87,user_0056,Instagram,Software,Blender Pro,KitchenAce,The new Blender Pro is a game-changer. So happy with this purchase!,2024-12-26 15:37:00,195,40,11,0.8617,positive,positive
+25,daily_shopper_374,Facebook,Electronics,Security Camera,SafeHome,My life changed after getting Security Camera. No exaggeration!,2024-12-26 17:01:00,59,4,2,0.0,neutral,positive
+144,user_0040,LinkedIn,Appliances,Fitness Tracker,FitPlus,Just unboxed my Fitness Tracker. Will share my full review after using it.,2024-12-26 21:23:00,47,7,6,0.0,neutral,neutral
+345,daily_shopper_239,Instagram,Accessories,Coffee Maker Elite,BrewCo,Deeply disappointed with Coffee Maker Elite. Stopped working within a week.,2024-12-26 23:49:00,190,36,23,-0.671,negative,negative
+335,real_opinion_936,LinkedIn,Accessories,Blender Pro,KitchenAce,Thrilled with Blender Pro! The features are exactly what I needed. #UnboxingDay,2024-12-27 07:19:00,215,42,3,0.5546,positive,positive
+163,user_0174,LinkedIn,Accessories,Security Camera,SafeHome,Returns process for SafeHome is a nightmare. Stuck with a broken Security Camera.,2024-12-27 10:08:00,24,3,2,-0.868,negative,negative
+311,happy_customer_812,Reddit,Accessories,Coffee Maker Elite,BrewCo,Can't stop recommending Coffee Maker Elite to everyone I know. Totally worth it!,2024-12-27 10:55:00,116,4,9,0.4522,positive,positive
+175,user_0081,Reddit,Software,AirPods Pro,SoundWave,Thrilled with AirPods Pro! The features are exactly what I needed.,2024-12-27 11:00:00,493,70,62,0.5546,positive,positive
+277,user_0168,Instagram,Electronics,Coffee Maker Elite,BrewCo,Returns process for BrewCo is a nightmare. Stuck with a broken Coffee Maker Elite. 😊 #Happy,2024-12-27 16:52:00,180,2,6,-0.6778,negative,negative
+216,user_0127,Twitter,Electronics,Smart Watch V3,TimeTech,Honestly impressed by TimeTech's commitment to quality. Smart Watch V3 is flawless.,2024-12-27 19:05:00,395,79,18,0.8957,positive,positive
+316,user_0084,LinkedIn,Appliances,Gaming Mouse,PixelGear,Loved every bit of using Gaming Mouse. Will be a loyal customer forever.,2024-12-28 09:18:00,14,3,0,0.7039,positive,positive
+214,user_0051,Reddit,Appliances,Fitness Tracker,FitPlus,FitPlus released the new Fitness Tracker. Interesting specs on paper.,2024-12-28 09:32:00,95,11,0,0.0,neutral,neutral
+237,user_0071,LinkedIn,Software,Gaming Mouse,PixelGear,Incredible experience with PixelGear. Will definitely buy again. 😤 #Frustrated,2024-12-28 11:32:00,198,26,19,0.1489,positive,positive
+5,real_opinion_33,Facebook,Software,Robot Vacuum,CleanBot,Terrible quality! My Robot Vacuum broke in just 3 days. Very frustrated.,2024-12-28 13:45:00,79,12,10,-0.8144,negative,negative
+292,daily_shopper_285,Reddit,Services,Smart Watch V3,TimeTech,Returns process for TimeTech is a nightmare. Stuck with a broken Smart Watch V3. 😤 #Frustrated,2024-12-28 16:08:00,45,0,5,-0.954,negative,negative
+361,user_0184,Reddit,Electronics,Coffee Maker Elite,BrewCo,Complete waste of money. Coffee Maker Elite is nothing like what was advertised.,2024-12-28 16:13:00,192,34,1,-0.5546,negative,negative
+342,user_0086,Twitter,Appliances,Fitness Tracker,FitPlus,Can't stop recommending Fitness Tracker to everyone I know. Totally worth it! 🔥 #MustHave,2024-12-28 22:51:00,215,41,25,0.4522,positive,positive
+50,user_0124,Reddit,Software,Gaming Mouse,PixelGear,Ordered Gaming Mouse last week. Tracking shows it's out for delivery. 👎 #Disappointed,2024-12-29 15:35:00,1,0,0,-0.5546,negative,neutral
